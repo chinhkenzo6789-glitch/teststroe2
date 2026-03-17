@@ -1,0 +1,153 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #1e1e1e;
+  color: #fff;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: #2a2a2a;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  width: 70px;
+}
+
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-text {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.menu button {
+  background: transparent;
+  border: none;
+  color: #aaa;
+  margin-left: 5px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.menu button.active {
+  color: #fff;
+  box-shadow: 0 0 10px #00f0ff;
+}
+
+/* TAB */
+.tab {
+  display: none;
+  padding: 25px;
+}
+
+.tab.active {
+  display: block;
+}
+
+/* HERO ZIGZAG */
+.hero-row {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.hero-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  color: #aaa;
+  line-height: 1.6;
+}
+
+.hero-img {
+  flex: 1;
+}
+
+.hero-img img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* PRODUCT GRID */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.product {
+  background: #2a2a2a;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.product img {
+  width: 100%;
+}
+
+.product-info {
+  padding: 10px;
+  font-size: 13px;
+}
+
+/* EMPTY */
+.empty {
+  text-align: center;
+  color: #777;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .hero-row {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero-row.reverse {
+    flex-direction: column;
+  }
+
+  .menu {
+    overflow-x: auto;
+  }
+
+  .menu button {
+    flex: 0 0 auto;
+    font-size: 12px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  }
+
+}

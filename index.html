@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>CINO Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo-box">
+    <img src="./assets/logo.png" class="logo">
+    <span class="logo-text">CINO Designer</span>
+  </div>
+
+  <nav class="menu">
+    <button data-tab="home" class="active">Trang chủ</button>
+    <button data-tab="tainguyen">Tài nguyên</button>
+    <button data-tab="phanmem">Phần mềm</button>
+    <button data-tab="jsx">JSX Photoshop</button>
+    <button data-tab="panel">Panel</button>
+    <button data-tab="video">Project video</button>
+    <button data-tab="contact">Liên hệ</button>
+  </nav>
+</header>
+
+<main id="content">
+
+  <!-- HOME -->
+  <section id="home" class="tab active">
+
+    <!-- BLOCK 1 -->
+    <div class="hero-row">
+      <div class="hero-text">
+        <h2>Kho tài nguyên Photoshop cao cấp</h2>
+        <p>Preset – Action – LUT – PSD tối ưu cho studio cưới</p>
+      </div>
+      <div class="hero-img">
+        <img src="./assets/thumb1.jpg">
+      </div>
+    </div>
+
+    <!-- BLOCK 2 -->
+    <div class="hero-row reverse">
+      <div class="hero-text">
+        <h2>Tăng tốc workflow</h2>
+        <p>Tự động hoá chỉnh ảnh – tiết kiệm thời gian làm việc</p>
+      </div>
+      <div class="hero-img">
+        <img src="./assets/thumb2.jpg">
+      </div>
+    </div>
+
+    <!-- BLOCK 3 -->
+    <div class="hero-row">
+      <div class="hero-text">
+        <h2>Dành riêng cho studio cưới</h2>
+        <p>Thiết kế tối ưu cho xử lý ảnh số lượng lớn</p>
+      </div>
+      <div class="hero-img">
+        <img src="./assets/thumb1.jpg">
+      </div>
+    </div>
+
+  </section>
+
+  <!-- TÀI NGUYÊN -->
+  <section id="tainguyen" class="tab">
+    <div id="product-list" class="product-grid"></div>
+  </section>
+
+  <section id="phanmem" class="tab"><div class="empty">Đang cập nhật</div></section>
+  <section id="jsx" class="tab"><div class="empty">Đang cập nhật</div></section>
+  <section id="panel" class="tab"><div class="empty">Đang cập nhật</div></section>
+  <section id="video" class="tab"><div class="empty">Đang cập nhật</div></section>
+
+  <section id="contact" class="tab">
+    <div class="empty">
+      Liên hệ hỗ trợ <br>
+      Zalo: Nguyễn Đức Chính <br>
+      Phone: 0969.456.914
+    </div>
+  </section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
